@@ -1,4 +1,4 @@
-# alena-by-pack
+# elkit
 
 
 A personal starter toolkit for Node.js development by Alena Elhel.
